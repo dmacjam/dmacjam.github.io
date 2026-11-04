@@ -17,7 +17,7 @@ description: "Jakub Mačina trains AI to work with people, not just for them: mu
 
 <p><strong>Post-training AI for better human-AI collaboration</strong></p>
 
-<p>Multi-turn reinforcement learning and post-training to build AI collaborators that know when to help, when to ask and when to let you think, and with a measure of success by what people can do afterwards.</p>
+<p>Multi-turn reinforcement learning and long-horizon post-training to build AI collaborators that know when to help, when to ask and when to let you think, and with a measure of success by what people can do afterwards.</p>
 
 <p>Researcher at ETH Zurich. <a href="https://ellis.eu/person/jakub-macina" target="_blank">ELLIS member</a>. </p>
 
