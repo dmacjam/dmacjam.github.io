@@ -190,10 +190,11 @@ More: <a href="https://ethz.ch/en/news-and-events/eth-news/news/2026/06/how-ai-c
     <i>Advances in Intelligent Systems and Computing 2019</i><br><br>
     </ui>
     <ui>
-    <a href="https://wikt.kkui.fei.tuke.sk/2017/zbornik/s02_paper05x.pdf" target="_blank">
+    <a href="/papers/kovacs2017image.pdf" target="_blank">
     <b>Image Content Based Recommendations in Fashion Industry</b></a>
-    <br>Peter Kovacs, Matus Cimerman, <b>Jakub Macina</b><br>
-    <i>12th Workshop on Intelligent and Knowledge-oriented Technologies 2017</i><br><br>
+    <br>Peter Kovács, Matúš Cimerman, <b>Jakub Mačina</b><br>
+    <i>Proceedings of the 12th Workshop on Intelligent and Knowledge-oriented Technologies (WIKT 2017)</i>, pp. 51–55, Technical University of Košice, ISBN 978-80-553-2876-8<br>
+    <a href="/papers/kovacs2017image.pdf" target="_blank">PDF</a> · <a href="/papers/kovacs2017image/">Abstract &amp; BibTeX</a><br><br>
     </ui>
     <ui>
     <a href="https://dl.acm.org/doi/10.1145/3109859.3109886" target="_blank">
